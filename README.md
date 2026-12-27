@@ -1,2 +1,2 @@
-# hangman_game
+# codealpha_hangman
 a simple hangman game built using  python
